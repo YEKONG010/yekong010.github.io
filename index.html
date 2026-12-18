@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>黄佳豪 | Java 后端开发 · 个人作品集</title>
-<meta name="description" content="黄佳豪的个人作品集：软件工程本科（2026 届），专注 Java 后端开发。Spring Boot / MyBatis-Plus / Redis / MySQL / Vue3 技术栈，两个从 0 到 1 的完整项目与多项竞赛奖项。" />
+<title>黄佳豪 | Java / Python 后端开发 · 个人作品集</title>
+<meta name="description" content="黄佳豪的个人作品集：软件工程本科（2026 届），现任数谷智能 Python 开发工程师，做企业知识库与 AI 秘书。Python/FastAPI + Java/Spring Boot 双栈，企业级项目实战 + 两个从 0 到 1 的个人系统。" />
 <meta name="author" content="黄佳豪" />
 <meta name="theme-color" content="#0073e6" />
 <meta property="og:type" content="website" />
-<meta property="og:title" content="黄佳豪 | Java 后端开发 · 个人作品集" />
-<meta property="og:description" content="Spring Boot / Redis / MySQL 后端开发，博客平台与外卖系统两个完整项目实战。" />
+<meta property="og:title" content="黄佳豪 | Java / Python 后端开发 · 个人作品集" />
+<meta property="og:description" content="数谷智能 Python 开发工程师：企业知识库（FastAPI + Vue3）与 AI 秘书（Spring Boot + 小程序）项目实战。" />
 <meta property="og:url" content="https://yekong010.github.io/" />
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
 <script>
@@ -520,10 +520,10 @@ img, svg { display: block; max-width: 100%; }
 }
 pre.code {
   margin: 0;
-  padding: 14px 16px 16px;
+  padding: 12px 14px 14px;
   font-family: var(--mono);
-  font-size: 0.72rem;
-  line-height: 1.75;
+  font-size: 0.68rem;
+  line-height: 1.7;
   color: var(--text-2);
   overflow: hidden;
   white-space: pre;
@@ -538,7 +538,7 @@ pre.code {
 [data-theme="dark"] .c-type { color: #67e8f9; }
 [data-theme="dark"] .c-fn { color: #fbbf24; }
 
-.gpa-card { top: 208px; left: 0; width: 200px; padding: 16px; animation-delay: 1.4s; }
+.gpa-card { top: 244px; left: 0; width: 200px; padding: 16px; animation-delay: 1.4s; }
 .mini-label {
   display: flex;
   align-items: center;
@@ -556,7 +556,7 @@ pre.code {
 .bar { height: 6px; border-radius: 999px; background: var(--chip-bg); overflow: hidden; margin-top: 10px; }
 .bar > i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--primary), var(--accent)); }
 
-.proj-mini { top: 208px; right: 0; width: 208px; padding: 16px; animation-delay: 2.6s; }
+.proj-mini { top: 244px; right: 0; width: 206px; padding: 16px; animation-delay: 2.6s; }
 .proj-mini .row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
 .proj-mini strong { font-size: 1.5rem; font-weight: 800; letter-spacing: -0.03em; }
 .proj-mini em { font-style: normal; font-size: 0.72rem; color: var(--text-3); }
@@ -567,7 +567,7 @@ pre.code {
 }
 .proj-mini li .ic { width: 13px; height: 13px; color: var(--green); }
 
-.ai-mini { top: 336px; left: 18%; width: 220px; padding: 14px 16px; animation-delay: 3.4s; display: flex; gap: 11px; align-items: center; }
+.ai-mini { top: 352px; left: 18%; width: 220px; padding: 14px 16px; animation-delay: 3.4s; display: flex; gap: 11px; align-items: center; }
 .ai-mini .ai-icon {
   width: 34px; height: 34px; border-radius: 10px; flex: none;
   display: grid; place-items: center;
@@ -771,6 +771,7 @@ pre.code {
   pointer-events: none;
 }
 .pc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 14px; position: relative; z-index: 1; }
+.pc-top-right { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
 .pc-icon {
   width: 42px; height: 42px; border-radius: 13px; flex: none;
   display: grid; place-items: center;
@@ -828,6 +829,46 @@ pre.code {
   background: color-mix(in srgb, var(--amber) 14%, transparent);
 }
 .gh-link { margin-top: 22px; display: flex; justify-content: center; }
+
+/* ==========================================================================
+   9.5 工作经历
+   ========================================================================== */
+.exp-card { padding: 26px; }
+@media (min-width: 768px) { .exp-card { padding: 32px; } }
+.exp-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 18px; flex-wrap: wrap; }
+.exp-identity { display: flex; align-items: center; gap: 14px; }
+.exp-logo {
+  width: 46px; height: 46px; border-radius: 14px; flex: none;
+  display: grid; place-items: center;
+  color: #fff;
+  background: linear-gradient(135deg, var(--primary), var(--accent));
+  box-shadow: 0 8px 20px var(--ring);
+}
+.exp-logo .ic { width: 22px; height: 22px; }
+.exp-co { font-size: 1.18rem; font-weight: 700; letter-spacing: -0.01em; }
+.exp-role { margin-top: 2px; font-size: 0.86rem; font-weight: 600; color: var(--primary); }
+.exp-meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; font-size: 0.8rem; color: var(--text-3); }
+.exp-meta span { display: inline-flex; align-items: center; gap: 7px; }
+.exp-meta .ic { width: 14px; height: 14px; color: var(--primary); }
+.exp-duties { margin-top: 20px; padding-top: 20px; border-top: 1px dashed var(--line); }
+.exp-sub { margin-top: 26px; font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-3); }
+.exp-projects { display: grid; gap: 14px; margin-top: 10px; }
+@media (min-width: 900px) { .exp-projects { grid-template-columns: 1fr 1fr; } }
+.exp-item { padding: 18px; border-radius: var(--r-md); background: var(--card-2); border: 1px solid var(--line-2); }
+.exp-item-head { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.exp-item-name { font-size: 0.98rem; font-weight: 700; }
+.exp-item-en { font-family: var(--mono); font-size: 0.68rem; color: var(--text-3); }
+.exp-item-desc { margin-top: 8px; font-size: 0.82rem; color: var(--text-2); }
+.exp-item .chips { margin-top: 12px; }
+.exp-item .chips .chip { font-size: 0.68rem; padding: 4px 9px; }
+.exp-item-foot { margin-top: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.exp-item-foot a { font-size: 0.76rem; font-weight: 600; color: var(--primary); display: inline-flex; align-items: center; gap: 5px; }
+.exp-item-foot a .ic { width: 13px; height: 13px; }
+.exp-badge {
+  font-size: 0.66rem; font-weight: 700; letter-spacing: 0.06em;
+  padding: 3px 8px; border-radius: 6px;
+  color: var(--primary); background: color-mix(in srgb, var(--primary) 11%, transparent);
+}
 
 /* ==========================================================================
    10. 荣誉
@@ -1027,6 +1068,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
     <nav class="nav" id="nav" aria-label="主导航">
       <a href="#about">关于我</a>
+      <a href="#experience">工作经历</a>
       <a href="#stack">技术栈</a>
       <a href="#projects">项目经历</a>
       <a href="#honors">荣誉奖项</a>
@@ -1050,8 +1092,9 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
 <div class="mobile-nav" id="mobileNav">
   <a href="#about"><svg class="ic"><use href="#i-sparkle"></use></svg>关于我</a>
+  <a href="#experience"><svg class="ic"><use href="#i-briefcase"></use></svg>工作经历</a>
   <a href="#stack"><svg class="ic"><use href="#i-layers"></use></svg>技术栈</a>
-  <a href="#projects"><svg class="ic"><use href="#i-briefcase"></use></svg>项目经历</a>
+  <a href="#projects"><svg class="ic"><use href="#i-terminal"></use></svg>项目经历</a>
   <a href="#honors"><svg class="ic"><use href="#i-trophy"></use></svg>荣誉奖项</a>
   <a href="#contact"><svg class="ic"><use href="#i-mail"></use></svg>联系我</a>
   <a href="assets/resume.pdf" download="黄佳豪-Java后端开发-简历.pdf"><svg class="ic"><use href="#i-download"></use></svg>下载简历 PDF</a>
@@ -1065,22 +1108,22 @@ html.js .reveal.in { opacity: 1; transform: none; }
       <div>
         <div class="badge">
           <span class="pulse-dot"></span>
-          <span>2026 届毕业生 · 正在寻找 Java 后端开发机会</span>
+          <span>Python 开发工程师 · 1 年企业级项目经验 · 开放 Java 后端机会</span>
         </div>
 
         <p class="hero-kicker">Hello, I'm</p>
         <h1 class="hero-name">黄佳豪</h1>
-        <span class="hero-role gradient-text">Java 后端开发工程师</span>
+        <span class="hero-role gradient-text">Java / Python 后端开发</span>
 
         <p class="hero-desc">
-          软件工程本科在读，专注 <strong>Java 后端</strong>。用 <strong>Spring Boot</strong> 搭业务骨架，
-          用 <strong>Redis 缓存与异步化</strong> 把接口做快，用 <strong>AOP 切面与规范</strong> 把代码做稳。
-          从 0 到 1 完成过博客平台与外卖系统两个完整项目，业务闭环、缓存一致性、实时推送都亲手落过地。
+          软件工程本科（2026 届），目前在数谷智能任 <strong>Python 开发工程师</strong>，做企业知识库与 AI 应用。
+          用 <strong>FastAPI + Vue3</strong> 落地流式问答与文档治理，也在 <strong>Spring Boot</strong> 项目里做过
+          <strong>缓存、切面、实时推送</strong>。习惯先把边界与一致性想清楚，再把接口做稳。
         </p>
 
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#projects">
-            查看项目经历
+          <a class="btn btn-primary" href="#experience">
+            查看工作经历
             <svg class="ic"><use href="#i-arrow-right"></use></svg>
           </a>
           <a class="btn btn-ghost" href="assets/resume.pdf" download="黄佳豪-Java后端开发-简历.pdf">
@@ -1090,7 +1133,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
         </div>
 
         <div class="hero-meta">
-          <span><svg class="ic"><use href="#i-cap"></use></svg>东莞城市学院 · 软件工程</span>
+          <span><svg class="ic"><use href="#i-briefcase"></use></svg>数谷智能科技（广东）· Python 开发</span>
           <span><svg class="ic"><use href="#i-pin"></use></svg>广东汕头 / 东莞</span>
           <span><svg class="ic"><use href="#i-mail"></use></svg>926191403@qq.com</span>
         </div>
@@ -1102,14 +1145,17 @@ html.js .reveal.in { opacity: 1; transform: none; }
         <div class="float-card code-card">
           <div class="code-head">
             <span class="dot r"></span><span class="dot y"></span><span class="dot g"></span>
-            <span class="code-title">PostServiceImpl.java</span>
+            <span class="code-title">chat.py</span>
           </div>
-          <pre class="code"><code><span class="c-cmt">// 首页文章列表：缓存 + 异步统计阅读量</span>
-<span class="c-anno">@Cacheable</span>(value = <span class="c-str">"post:list"</span>, key = <span class="c-str">"#page.current"</span>)
-<span class="c-kw">public</span> <span class="c-type">IPage</span>&lt;<span class="c-type">PostVO</span>&gt; <span class="c-fn">list</span>(<span class="c-type">Page</span>&lt;<span class="c-type">Post</span>&gt; page) {
-    <span class="c-kw">return</span> postMapper.<span class="c-fn">selectPage</span>(page)
-        .<span class="c-fn">convert</span>(PostVO::of);
-}</code></pre>
+          <pre class="code"><code><span class="c-cmt"># 授权过滤后的流式问答（SSE）</span>
+<span class="c-anno">@router.post</span>(<span class="c-str">"/kb/{kb_id}/chat"</span>)
+<span class="c-kw">async def</span> <span class="c-fn">chat</span>(kb_id: <span class="c-type">int</span>, q: <span class="c-type">ChatIn</span>,
+               user: <span class="c-type">User</span> = <span class="c-type">Depends</span>(auth)):
+    docs = <span class="c-kw">await</span> search.filtered(user, kb_id, q.text)
+    <span class="c-kw">async def</span> <span class="c-fn">stream</span>():
+        <span class="c-kw">async for</span> c <span class="c-kw">in</span> gateway.stream(q.text, docs):
+            <span class="c-kw">yield</span> <span class="c-str">f"data: {c}\n\n"</span>
+    <span class="c-kw">return</span> <span class="c-type">StreamingResponse</span>(stream(), media_type=<span class="c-type">SSE</span>)</code></pre>
         </div>
 
         <div class="float-card gpa-card">
@@ -1120,20 +1166,20 @@ html.js .reveal.in { opacity: 1; transform: none; }
 
         <div class="float-card proj-mini">
           <div class="row">
-            <strong>2</strong>
+            <strong>4</strong>
             <em>个完整项目</em>
           </div>
           <ul>
-            <li><svg class="ic"><use href="#i-check"></use></svg>夜辰博客 · Spring Boot + Vue3</li>
-            <li><svg class="ic"><use href="#i-check"></use></svg>渴了么外卖 · WebSocket 推送</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>砚知知识库 · FastAPI</li>
+            <li><svg class="ic"><use href="#i-check"></use></svg>AI 秘书 · Spring Boot</li>
           </ul>
         </div>
 
         <div class="float-card ai-mini">
           <div class="ai-icon"><svg class="ic"><use href="#i-sparkle"></use></svg></div>
           <div>
-            <strong>AI 辅助开发</strong>
-            <span>熟练用 AI 插件提升交付效率</span>
+            <strong>AI 应用落地</strong>
+            <span>流式问答 · 模型网关 · RAG</span>
           </div>
         </div>
       </div>
@@ -1145,11 +1191,11 @@ html.js .reveal.in { opacity: 1; transform: none; }
     <div class="container">
       <div class="metrics-grid">
         <div class="metric">
-          <div class="metric-val gradient-text">3.77<small> / 5.00</small></div>
-          <div class="metric-label">专业绩点</div>
+          <div class="metric-val gradient-text">1<small> 年</small></div>
+          <div class="metric-label">企业开发经验</div>
         </div>
         <div class="metric">
-          <div class="metric-val">2<small> 个</small></div>
+          <div class="metric-val">4<small> 个</small></div>
           <div class="metric-label">完整实战项目</div>
         </div>
         <div class="metric">
@@ -1157,8 +1203,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
           <div class="metric-label">竞赛获奖 · 奖学金</div>
         </div>
         <div class="metric">
-          <div class="metric-val">3<small> 项</small></div>
-          <div class="metric-label">技能认证</div>
+          <div class="metric-val">3.77<small> / 5.00</small></div>
+          <div class="metric-label">专业绩点</div>
         </div>
       </div>
     </div>
@@ -1170,7 +1216,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
       <div class="section-head reveal">
         <p class="eyebrow">About Me</p>
         <h2 class="section-title">把「能跑」做成「跑得稳」</h2>
-        <p class="section-desc">一位关注工程质量与业务落地的 Java 后端开发者。</p>
+        <p class="section-desc">一位在做企业级 AI 应用、也写得动 Java 的后端开发者。</p>
       </div>
 
       <div class="bento">
@@ -1181,19 +1227,20 @@ html.js .reveal.in { opacity: 1; transform: none; }
           </p>
           <p class="about-text">
             2022 年进入东莞城市学院软件工程专业，从 Java 基础、数据结构一路做到完整的 Web 系统。
-            两个项目里，我把缓存、异步、切面、实时通信这些「面试常问、落地常错」的点都真实用过一遍：
-            博客平台做 Redis 缓存与 @Async 异步统计，外卖系统做 WebSocket 订单推送、定时任务与缓存双删。
+            入职数谷智能后转向 Python 后端，用 FastAPI + Vue3 落地企业知识库的流式问答、文档治理与
+            ACL/ABAC 权限体系；也在 AI 秘书项目里做小程序与后端功能（协同待办、订阅消息、TTS 提醒、分享裂变）。
           </p>
           <p class="about-text">
-            对代码保持热情，也在意整体结构是否规范可维护；团队协作中沟通直接、做事踏实，愿意为团队和公司创造价值。
+            技术偏好很明确：先把边界与一致性想清楚，再动手写代码；接口要能压测、权限要能审计、
+            数据要能对得上。对代码保持热情，也在意整体结构是否规范可维护，愿意为团队和公司创造价值。
           </p>
           <div class="chips">
-            <span class="chip primary">Java 后端</span>
-            <span class="chip primary">业务建模</span>
-            <span class="chip">性能与缓存</span>
+            <span class="chip primary">Python / FastAPI</span>
+            <span class="chip primary">Java / Spring Boot</span>
+            <span class="chip">企业知识库</span>
+            <span class="chip">权限与审计</span>
+            <span class="chip accent">AI 应用落地</span>
             <span class="chip">工程规范</span>
-            <span class="chip accent">AI 提效</span>
-            <span class="chip">持续学习</span>
           </div>
         </article>
 
@@ -1204,7 +1251,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
             <div class="info-row"><dt>民族</dt><dd>汉</dd></div>
             <div class="info-row"><dt>籍贯</dt><dd>广东汕头</dd></div>
             <div class="info-row"><dt>政治面貌</dt><dd>共青团员</dd></div>
-            <div class="info-row"><dt>求职岗位</dt><dd>Java 开发</dd></div>
+            <div class="info-row"><dt>求职岗位</dt><dd>Java / Python 后端</dd></div>
+            <div class="info-row"><dt>工作年限</dt><dd>1 年（在职）</dd></div>
             <div class="info-row"><dt>学历</dt><dd>本科 · 2026 届</dd></div>
           </dl>
         </article>
@@ -1289,8 +1337,12 @@ html.js .reveal.in { opacity: 1; transform: none; }
           <div class="status-row"><span class="pulse-dot"></span>开放机会中</div>
           <div class="status-grid">
             <div class="status-cell">
+              <div class="k">当前状态</div>
+              <div class="v">在职 · 数谷智能</div>
+            </div>
+            <div class="status-cell">
               <div class="k">目标岗位</div>
-              <div class="v">Java 后端开发</div>
+              <div class="v">Java / Python 后端</div>
             </div>
             <div class="status-cell">
               <div class="k">期望城市</div>
@@ -1298,15 +1350,100 @@ html.js .reveal.in { opacity: 1; transform: none; }
             </div>
             <div class="status-cell">
               <div class="k">到岗时间</div>
-              <div class="v">可实习 / 可全职</div>
-            </div>
-            <div class="status-cell">
-              <div class="k">毕业时间</div>
-              <div class="v">2026 年</div>
+              <div class="v">一个月内 · 可协商</div>
             </div>
           </div>
         </article>
       </div>
+    </div>
+  </section>
+
+  <!-- ================= 工作经历 ================= -->
+  <section class="section" id="experience">
+    <div class="container">
+      <div class="section-head reveal">
+        <p class="eyebrow">Experience</p>
+        <h2 class="section-title">一年企业级 AI 应用实战</h2>
+        <p class="section-desc">在职 Python 开发：企业知识库与 AI 秘书两条产品线，从接口、权限到前端联调全覆盖。</p>
+      </div>
+
+      <article class="card exp-card reveal">
+        <div class="exp-head">
+          <div class="exp-identity">
+            <span class="exp-logo"><svg class="ic"><use href="#i-briefcase"></use></svg></span>
+            <div>
+              <p class="exp-co">数谷智能科技（广东）有限公司</p>
+              <p class="exp-role">Python 开发工程师 · 企业级 AI 应用</p>
+            </div>
+          </div>
+          <span class="edu-time">2025.12 – 至今</span>
+        </div>
+
+        <div class="exp-meta">
+          <span><svg class="ic"><use href="#i-pin"></use></svg>广东</span>
+          <span><svg class="ic"><use href="#i-clock"></use></svg>在职 · 满 1 年</span>
+          <span><svg class="ic"><use href="#i-server"></use></svg>后端主力 + 跨栈协作</span>
+        </div>
+
+        <ul class="bullets exp-duties">
+          <li><svg class="ic"><use href="#i-check"></use></svg><span><b>流式问答链路</b>：SSE 流式输出 + 多轮上下文 + 引用索引，前端 Vue3 实现流式渲染与引用悬浮卡，支持随时停止生成。</span></li>
+          <li><svg class="ic"><use href="#i-check"></use></svg><span><b>权限体系</b>：访问策略重构为「默认允许 + 显式拒绝」，扩展到目录维度 ACL，补委托授权、审计筛选与下载前 403 预检。</span></li>
+          <li><svg class="ic"><use href="#i-check"></use></svg><span><b>文档治理</b>：上传 / 覆盖升级 / 复核发布 / 隔离恢复 / 回收站全流程；文档与临时附件在线预览（图片、文本、Office、PDF），解析时间与正文长度双重预算。</span></li>
+          <li><svg class="ic"><use href="#i-check"></use></svg><span><b>数据与工程</b>：重做数据统计页并开放个人视图；维护 001→027 编号幂等 SQL 迁移与初始化脚本，配合鉴权矩阵测试、UI 自检脚本做质量门禁。</span></li>
+          <li><svg class="ic"><use href="#i-check"></use></svg><span><b>AI 秘书小程序</b>：好友 / 团队协同待办全链路、订阅消息模板适配、TTS 播报改为串行按序朗读并规范化时间日期、分享裂变与内部邀请保护、AI 图片生成。</span></li>
+        </ul>
+
+        <p class="exp-sub">参与的项目</p>
+        <div class="exp-projects">
+          <div class="exp-item">
+            <div class="exp-item-head">
+              <span class="exp-item-name">砚知企业知识库</span>
+              <span class="exp-item-en">yanzi_kb</span>
+              <span class="exp-badge">2026.11 – 至今</span>
+            </div>
+            <p class="exp-item-desc">
+              企业知识库平台：文档上传与复核回收治理、组织权限与文档级 ACL/ABAC、授权过滤后的检索问答、OpenAI 兼容模型网关与审计留痕。
+            </p>
+            <div class="chips">
+              <span class="chip">Python 3.12</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">Vue3</span>
+              <span class="chip">TypeScript</span>
+              <span class="chip">SSE</span>
+            </div>
+            <div class="exp-item-foot">
+              <a href="https://github.com/YEKONG010/yanzi_kb" target="_blank" rel="noopener">
+                <svg class="ic"><use href="#i-github"></use></svg>查看仓库
+              </a>
+            </div>
+          </div>
+
+          <div class="exp-item">
+            <div class="exp-item-head">
+              <span class="exp-item-name">AI 智能秘书</span>
+              <span class="exp-item-en">Secretary-AI</span>
+              <span class="exp-badge">2026.05 – 至今</span>
+            </div>
+            <p class="exp-item-desc">
+              AI 秘书系统：AI 对话与任务规划、待办日程、会员订阅与订单、人脸识别；Spring Boot 后端 + Vue2 后台 + 微信小程序三端。
+            </p>
+            <div class="chips">
+              <span class="chip">Spring Boot</span>
+              <span class="chip">Java 17</span>
+              <span class="chip">MyBatis-Plus</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">Redis</span>
+              <span class="chip">微信小程序</span>
+            </div>
+            <div class="exp-item-foot">
+              <a href="https://github.com/YEKONG010/AI-sec" target="_blank" rel="noopener">
+                <svg class="ic"><use href="#i-github"></use></svg>查看仓库
+              </a>
+            </div>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -1316,7 +1453,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
       <div class="section-head reveal">
         <p class="eyebrow">Tech Stack</p>
         <h2 class="section-title">从接口到数据，一套能落地的后端能力</h2>
-        <p class="section-desc">Java 生态为主，前端能看能改，工具链日常可用。</p>
+        <p class="section-desc">Python / FastAPI 为主力，Java 生态能独立开发，前端与工具链日常可用。</p>
       </div>
 
       <div class="bento">
@@ -1346,36 +1483,60 @@ html.js .reveal.in { opacity: 1; transform: none; }
         </article>
 
         <article class="card stack-card b-2 reveal">
+          <h3><svg class="ic"><use href="#i-terminal"></use></svg>后端开发 · Python / FastAPI</h3>
+          <p class="stack-sub">在职主力方向：企业知识库与 AI 应用的后端实现</p>
+          <div class="chips">
+            <span class="chip primary">Python 3.12</span>
+            <span class="chip primary">FastAPI</span>
+            <span class="chip">uv / venv</span>
+            <span class="chip">pymysql</span>
+            <span class="chip">SSE 流式输出</span>
+            <span class="chip">RESTful API</span>
+            <span class="chip">SQL 迁移</span>
+            <span class="chip">pytest</span>
+            <span class="chip">multipart 文件解析</span>
+          </div>
+          <ul class="bullets" style="margin-top:18px">
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>接口设计</b>：按资源拆分路由，统一鉴权依赖（会话 / 文档 / 知识库三级），错误统一走 ApiError 契约。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>流式问答</b>：SSE 输出 + 多轮上下文 + 引用索引，配合前端流式渲染与停止生成。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>工程规范</b>：uv workspace 多包拆分、编号幂等迁移脚本、鉴权矩阵测试做硬门禁。</span></li>
+          </ul>
+        </article>
+
+        <article class="card stack-card b-2 reveal">
           <h3><svg class="ic"><use href="#i-database"></use></svg>数据与缓存</h3>
-          <p class="stack-sub">关系型建模 + 缓存加速，关注数据一致性</p>
+          <p class="stack-sub">关系型建模 + 缓存加速，关注数据一致性与可迁移</p>
           <div class="chips">
             <span class="chip primary">MySQL</span>
             <span class="chip primary">Redis</span>
             <span class="chip">库表设计</span>
             <span class="chip">缓存预热</span>
             <span class="chip">缓存双删</span>
+            <span class="chip">编号幂等迁移</span>
             <span class="chip">String / Hash / List / Set / ZSet</span>
           </div>
           <ul class="bullets" style="margin-top:18px">
-            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>MySQL</b>：熟悉关系型数据库与库表设计，能写多表关联与分页查询。</span></li>
-            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>Redis</b>：熟悉基本数据类型与使用场景，缓存首页列表、热门标签、分类等高频数据。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>MySQL</b>：库表设计与多表关联分页；用编号迁移脚本管理 001→027 的 schema 演进，进度落库可幂等重跑。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>Redis</b>：熟悉常用数据类型与场景，缓存首页列表、热门标签等高频数据。</span></li>
             <li><svg class="ic"><use href="#i-check"></use></svg><span><b>一致性</b>：AOP 实现缓存双删延迟机制，避免数据库与缓存不一致导致的脏读。</span></li>
           </ul>
         </article>
 
         <article class="card stack-card reveal">
-          <h3><svg class="ic"><use href="#i-code"></use></svg>前端与交互</h3>
-          <p class="stack-sub">能看懂、能改、能联调</p>
+          <h3><svg class="ic"><use href="#i-code"></use></svg>前端与小程序</h3>
+          <p class="stack-sub">能改、能联调，也写过小程序端</p>
           <div class="chips">
-            <span class="chip">HTML</span>
-            <span class="chip">CSS</span>
-            <span class="chip">JavaScript</span>
             <span class="chip">Vue3</span>
+            <span class="chip">TypeScript</span>
+            <span class="chip">Vite</span>
             <span class="chip">Element Plus</span>
+            <span class="chip">Vue2 + Element UI</span>
+            <span class="chip">微信小程序</span>
+            <span class="chip">Vant</span>
           </div>
           <ul class="bullets" style="margin-top:18px">
-            <li><svg class="ic"><use href="#i-check"></use></svg><span>掌握 HTML / CSS / JavaScript，了解 Vue 与 Element Plus。</span></li>
-            <li><svg class="ic"><use href="#i-check"></use></svg><span>能配合后端完成前后端联调，独立定位接口问题。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span>用 Vue3 + TypeScript 完成后台页面与流式问答渲染，能独立联调接口。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span>写过微信小程序：自动登录、请求拦截器与 501 自动重登、待办与个人中心页面。</span></li>
           </ul>
         </article>
 
@@ -1387,31 +1548,53 @@ html.js .reveal.in { opacity: 1; transform: none; }
             <span class="chip">Docker</span>
             <span class="chip">Linux</span>
             <span class="chip">Nginx</span>
-            <span class="chip">IDEA</span>
+            <span class="chip">uv</span>
+            <span class="chip">Maven</span>
+            <span class="chip">IDEA / VS Code</span>
             <span class="chip">Apifox</span>
             <span class="chip">Navicat</span>
-            <span class="chip">VMware</span>
+            <span class="chip">微信开发者工具</span>
           </div>
           <ul class="bullets" style="margin-top:18px">
-            <li><svg class="ic"><use href="#i-check"></use></svg><span>熟练使用 Git 分支协作与提交规范。</span></li>
-            <li><svg class="ic"><use href="#i-check"></use></svg><span>了解 Linux、Docker 基础指令，能完成项目部署与 Nginx 反向代理。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span>熟练使用 Git 分支协作与提交规范（develop / master 双分支约定）。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span>了解 Linux、Docker 基础指令，能完成部署与 Nginx 反向代理、Vite 本地代理联调。</span></li>
+          </ul>
+        </article>
+
+        <article class="card stack-card b-2 reveal">
+          <h3><svg class="ic"><use href="#i-sparkle"></use></svg>AI 应用能力</h3>
+          <p class="stack-sub">把大模型真正接进业务，而不只是调一次接口</p>
+          <div class="chips">
+            <span class="chip primary">OpenAI 兼容网关</span>
+            <span class="chip">SSE 流式</span>
+            <span class="chip">RAG 检索增强</span>
+            <span class="chip">多轮上下文</span>
+            <span class="chip">引用溯源</span>
+            <span class="chip">文档解析 / 切块</span>
+            <span class="chip">密钥加密落库</span>
+            <span class="chip">DeepSeek</span>
+          </div>
+          <ul class="bullets" style="margin-top:18px">
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>网关接入</b>：可配置 OpenAI 兼容模型（BaseURL / Key / Model），供应商密钥加密落库、仅掩码展示。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>问答体验</b>：流式输出、多轮上下文、引用索引与悬浮卡，未配置模型时降级为授权检索摘要。</span></li>
+            <li><svg class="ic"><use href="#i-check"></use></svg><span><b>业务侧 AI</b>：AI 对话与任务规划、AI 图片生成、人脸识别（face-api.js / MediaPipe）。</span></li>
           </ul>
         </article>
 
         <article class="card stack-card b-2 reveal">
           <h3><svg class="ic"><use href="#i-layers"></use></svg>能力自评</h3>
-          <p class="stack-sub">按简历真实掌握程度标注：熟练 / 熟悉 / 了解</p>
+          <p class="stack-sub">按真实掌握程度标注：熟练 / 熟悉 / 了解（不夸大）</p>
           <div class="skill-levels">
             <div>
-              <div class="level-head"><span class="name">Java 基础</span><span class="tag strong">熟练</span></div>
+              <div class="level-head"><span class="name">Python / FastAPI</span><span class="tag strong">熟练</span></div>
               <div class="level-bar"><i style="width:90%"></i></div>
             </div>
             <div>
-              <div class="level-head"><span class="name">Spring Boot / SSM</span><span class="tag strong">熟练</span></div>
+              <div class="level-head"><span class="name">Java 基础</span><span class="tag strong">熟练</span></div>
               <div class="level-bar"><i style="width:88%"></i></div>
             </div>
             <div>
-              <div class="level-head"><span class="name">MyBatis-Plus / MyBatisX</span><span class="tag strong">熟练</span></div>
+              <div class="level-head"><span class="name">Spring Boot / SSM</span><span class="tag strong">熟练</span></div>
               <div class="level-bar"><i style="width:86%"></i></div>
             </div>
             <div>
@@ -1419,7 +1602,11 @@ html.js .reveal.in { opacity: 1; transform: none; }
               <div class="level-bar"><i style="width:82%"></i></div>
             </div>
             <div>
-              <div class="level-head"><span class="name">MySQL</span><span class="tag">熟悉</span></div>
+              <div class="level-head"><span class="name">MySQL / SQL 迁移</span><span class="tag">熟悉</span></div>
+              <div class="level-bar"><i style="width:80%"></i></div>
+            </div>
+            <div>
+              <div class="level-head"><span class="name">权限模型 ACL / ABAC</span><span class="tag">熟悉</span></div>
               <div class="level-bar"><i style="width:74%"></i></div>
             </div>
             <div>
@@ -1427,12 +1614,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
               <div class="level-bar"><i style="width:72%"></i></div>
             </div>
             <div>
-              <div class="level-head"><span class="name">Vue3 / Element Plus</span><span class="tag">了解</span></div>
-              <div class="level-bar"><i style="width:55%"></i></div>
-            </div>
-            <div>
-              <div class="level-head"><span class="name">Linux / Docker</span><span class="tag">了解</span></div>
-              <div class="level-bar"><i style="width:50%"></i></div>
+              <div class="level-head"><span class="name">Vue3 / TypeScript</span><span class="tag">了解</span></div>
+              <div class="level-bar"><i style="width:60%"></i></div>
             </div>
           </div>
         </article>
@@ -1445,8 +1628,93 @@ html.js .reveal.in { opacity: 1; transform: none; }
     <div class="container">
       <div class="section-head reveal">
         <p class="eyebrow">Projects</p>
-        <h2 class="section-title">两个从 0 到 1 的完整项目</h2>
-        <p class="section-desc">覆盖内容管理与餐饮外卖两条业务线：后台管理、前台使用、缓存与实时通信全部亲手实现。</p>
+        <h2 class="section-title">四个完整项目：两条产品线 + 两个个人系统</h2>
+        <p class="section-desc">企业级知识库与 AI 秘书是工作产出，博客与外卖系统是独立完成的从 0 到 1。</p>
+      </div>
+
+      <!-- 工作项目 -->
+      <div class="project-grid">
+        <article class="card hoverable project-card reveal">
+          <div class="pc-top">
+            <span class="pc-icon"><svg class="ic"><use href="#i-database"></use></svg></span>
+            <span class="pc-top-right">
+              <span class="exp-badge">工作项目</span>
+              <span class="pc-time">2026.11 – 至今</span>
+            </span>
+          </div>
+          <h3 class="pc-name">砚知企业知识库</h3>
+          <p class="pc-kicker">企业级知识库平台 · 数谷智能</p>
+          <p class="pc-desc">
+            面向企业的知识库：文档上传 / 复核发布 / 隔离回收全流程治理，组织权限与文档级 ACL/ABAC，
+            授权过滤后的检索问答，OpenAI 兼容模型网关与全程审计留痕。
+          </p>
+          <div class="pc-stack">
+            <span class="chip">Python 3.12</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">uv workspace</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Vue3 + TS</span>
+            <span class="chip">SSE</span>
+            <span class="chip">OpenAI 兼容网关</span>
+          </div>
+          <ul class="pc-highlights">
+            <li><span class="num">01</span><span><b>SSE 流式问答</b>：多轮上下文 + 引用索引，前端流式渲染与引用悬浮卡，支持随时停止生成；未配置模型时降级为授权检索摘要。</span></li>
+            <li><span class="num">02</span><span><b>权限模型</b>：访问策略重构为「默认允许 + 显式拒绝」，扩展到目录维度 ACL，下载前 403 预检并在前端置灰提示。</span></li>
+            <li><span class="num">03</span><span><b>文档治理</b>：上传 / 覆盖升级 / 复核发布 / 隔离恢复 / 回收站，复审到期自动转待复核，全程审计留痕。</span></li>
+            <li><span class="num">04</span><span><b>在线预览</b>：文档与临时附件支持图片、文本、Office、PDF 预览，单文件解析时间与正文长度双重预算防止拖垮服务。</span></li>
+            <li><span class="num">05</span><span><b>工程门禁</b>：001→027 编号幂等 SQL 迁移、鉴权矩阵测试按端点断言能力、UI 自检脚本，接口按资源拆分避免千行文件。</span></li>
+          </ul>
+          <div class="pc-foot">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/YEKONG010/yanzi_kb" target="_blank" rel="noopener">
+              <svg class="ic"><use href="#i-github"></use></svg>查看仓库
+            </a>
+            <a class="btn btn-ghost btn-sm" href="#contact">聊聊这个项目<svg class="ic"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </article>
+
+        <article class="card hoverable project-card reveal">
+          <div class="pc-top">
+            <span class="pc-icon"><svg class="ic"><use href="#i-sparkle"></use></svg></span>
+            <span class="pc-top-right">
+              <span class="exp-badge">工作项目</span>
+              <span class="pc-time">2026.05 – 至今</span>
+            </span>
+          </div>
+          <h3 class="pc-name">AI 智能秘书 Secretary-AI</h3>
+          <p class="pc-kicker">AI 秘书系统 · 数谷智能</p>
+          <p class="pc-desc">
+            AI 秘书：AI 对话与任务规划、待办日程、会员订阅与订单、人脸识别。
+            三端产品：Spring Boot 后端 + Vue2 后台 + 微信小程序。
+          </p>
+          <div class="pc-stack">
+            <span class="chip">Spring Boot 3.5</span>
+            <span class="chip">Java 17</span>
+            <span class="chip">MyBatis-Plus</span>
+            <span class="chip">MySQL</span>
+            <span class="chip">Redis</span>
+            <span class="chip">JWT + RBAC</span>
+            <span class="chip">微信小程序 TS</span>
+          </div>
+          <ul class="pc-highlights">
+            <li><span class="num">01</span><span><b>协同待办</b>：好友、团队与协同待办全链路（建团 / 邀请 / 任务分配 / 边界校验），并完成小程序端交互与 UI 优化。</span></li>
+            <li><span class="num">02</span><span><b>提醒链路</b>：TTS 播报修复为串行按序朗读并规范化时间日期；统一提醒设置规则，消除无法送达的提醒与无限重试。</span></li>
+            <li><span class="num">03</span><span><b>订阅与增长</b>：小程序订阅消息模板适配（待办 / 开始 / 截止 / 地点 / 备注），分享裂变与内部成员邀请保护。</span></li>
+            <li><span class="num">04</span><span><b>AI 能力</b>：AI 对话、AI 图片生成；模型配置与 DeepSeek API Key 轮换、外部 API Key 管理。</span></li>
+            <li><span class="num">05</span><span><b>后台支撑</b>：RBAC 动态路由与按钮级权限、数据看板、人脸识别登录（face-api.js / MediaPipe）。</span></li>
+          </ul>
+          <div class="pc-foot">
+            <a class="btn btn-ghost btn-sm" href="https://github.com/YEKONG010/AI-sec" target="_blank" rel="noopener">
+              <svg class="ic"><use href="#i-github"></use></svg>查看仓库
+            </a>
+            <a class="btn btn-ghost btn-sm" href="#contact">聊聊这个项目<svg class="ic"><use href="#i-arrow-right"></use></svg></a>
+          </div>
+        </article>
+      </div>
+
+      <div class="section-head reveal" style="margin-top:56px">
+        <p class="eyebrow">Personal</p>
+        <h2 class="section-title" style="font-size:1.5rem">个人项目 · 从 0 到 1 独立完成</h2>
+        <p class="section-desc">在学期间自己选题、自己搭架构、自己写前后端的两套完整系统。</p>
       </div>
 
       <div class="project-grid">
@@ -1638,18 +1906,18 @@ html.js .reveal.in { opacity: 1; transform: none; }
             技术关键词
           </p>
           <div class="chips">
+            <span class="chip primary">Python</span>
+            <span class="chip primary">FastAPI</span>
             <span class="chip primary">Java</span>
-            <span class="chip primary">Spring Boot</span>
+            <span class="chip">Spring Boot</span>
             <span class="chip">MyBatis-Plus</span>
             <span class="chip">MySQL</span>
             <span class="chip">Redis</span>
-            <span class="chip">JWT</span>
-            <span class="chip">WebSocket</span>
-            <span class="chip">AOP</span>
-            <span class="chip">Vue3</span>
+            <span class="chip">SSE / 流式问答</span>
+            <span class="chip">ACL / ABAC</span>
+            <span class="chip">Vue3 / TS</span>
+            <span class="chip">微信小程序</span>
             <span class="chip">Git</span>
-            <span class="chip">Docker</span>
-            <span class="chip">Nginx</span>
           </div>
           <p class="about-text" style="margin-top:20px;font-size:0.8rem;color:var(--text-3)">
             自我评价：对代码保持高热情，注重整体结构规范与优化；沟通能力强、踏实肯干，习惯持续学习新技术，
@@ -1667,7 +1935,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
         <p class="eyebrow" style="justify-content:center">Contact</p>
         <h2>如果团队需要一个能把后端做稳的伙伴，我们聊聊？</h2>
         <p>
-          求职岗位：Java 开发。看到合适的机会欢迎随时联系我 —— 简历、项目源码、演示环境都可以提供。
+          求职岗位：Java / Python 后端开发。目前在数谷智能做企业级 AI 应用，看到合适的机会欢迎随时联系我
+          —— 简历、项目仓库、演示都可以提供。
         </p>
         <div class="contact-actions">
           <a class="btn btn-primary" href="mailto:926191403@qq.com">
@@ -1684,8 +1953,8 @@ html.js .reveal.in { opacity: 1; transform: none; }
           </a>
         </div>
         <div class="contact-facts">
-          <span><svg class="ic"><use href="#i-cap"></use></svg>东莞城市学院 · 软件工程（本科）</span>
-          <span><svg class="ic"><use href="#i-clock"></use></svg>2026 届 · 可实习 / 可全职</span>
+          <span><svg class="ic"><use href="#i-briefcase"></use></svg>数谷智能科技（广东）· Python 开发</span>
+          <span><svg class="ic"><use href="#i-clock"></use></svg>1 年经验 · 在职 · 一个月内可到岗</span>
           <span><svg class="ic"><use href="#i-pin"></use></svg>广东 · 可协商</span>
         </div>
       </div>
@@ -1705,6 +1974,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
       </div>
       <nav class="footer-links" aria-label="页脚导航">
         <a href="#about">关于我</a>
+        <a href="#experience">工作经历</a>
         <a href="#stack">技术栈</a>
         <a href="#projects">项目经历</a>
         <a href="#honors">荣誉奖项</a>

@@ -1,6 +1,6 @@
 # 黄佳豪 · 个人作品集（yekong010.github.io）
 
-用于求职的个人网站，面向 HR / 面试官，展示个人信息、技术栈、项目经历、竞赛荣誉与联系方式。
+用于求职的个人网站，面向 HR / 面试官，展示个人信息、工作经历、技术栈、项目、竞赛荣誉与联系方式。
 
 - 在线地址：<https://yekong010.github.io/>
 - 技术方案：**纯手写 HTML / CSS / JavaScript**，零框架、零构建、零外部依赖（图标是内联 SVG 雪碧图，字体走系统字体栈），国内访问不需要等 Google Fonts。
@@ -18,6 +18,10 @@
 │       └── repos.js        # 「GitHub 仓库」区块的数据源
 └── README.md
 ```
+
+## 页面区块
+
+`Hero → 指标条 → 关于我 → 工作经历 → 技术栈 → 项目经历（工作项目 / 个人项目 / GitHub 仓库）→ 荣誉奖项 → 联系 → 页脚`
 
 ## 本地预览
 
@@ -37,68 +41,46 @@ python -m http.server 8000
 | 想改什么 | 位置 | 搜索关键字 |
 | --- | --- | --- |
 | 姓名 / 英文名 | 头部、Hero、页脚 | `黄佳豪`、`HJ` |
-| 求职状态 / 意向岗位 | Hero 徽章、关于我 · 求职状态 | `正在寻找 Java 后端开发机会`、`开放机会中` |
+| 求职状态 / 意向岗位 | Hero 徽章、关于我 · 求职状态 | `Python 开发工程师 · 1 年企业级项目经验`、`开放机会中` |
 | 手机 / 邮箱 / GitHub | 关于我 · 联系方式、联系我、页脚 | `18029584295`、`926191403@qq.com`、`YEKONG010` |
 | 个人信息（出生年月等） | 关于我 · 基本信息 | `基本信息` |
 | 教育背景 / 绩点 / 主修课程 | 关于我 · 教育背景 | `东莞城市学院`、`3.77` |
+| 工作经历（公司 / 岗位 / 起止时间） | 工作经历区块 | `数谷智能科技`、`Python 开发工程师` |
+| 工作职责与参与项目 | 工作经历区块 | `exp-duties`、`exp-projects` |
 | 技术栈与能力条 | 技术栈区块 | `Tech Stack`、`能力自评` |
-| 项目经历 | 项目区块 | `夜辰博客`、`渴了么外卖系统` |
+| 项目经历（工作项目 / 个人项目） | 项目区块 | `砚知企业知识库`、`夜辰博客` |
 | 竞赛 / 奖学金 | 荣誉区块 | `竞赛获奖与奖学金` |
-| 技能认证 | 荣誉区块右侧卡片 | `技能认证` |
-| 指标数字（3.77 / 2 / 6 / 3） | Hero 下方的指标条 | `metrics-grid` |
+| 技能认证 / 技术关键词 | 荣誉区块右侧卡片 | `技能认证`、`技术关键词` |
+| 指标数字（1 年 / 4 个 / 6 项 / 3.77） | Hero 下方的指标条 | `metrics-grid` |
 | 简历 PDF | `assets/resume.pdf` | 直接覆盖同名文件即可 |
 
 ### 添加 / 修改 GitHub 仓库卡片
 
-编辑 `assets/js/repos.js`：
+编辑 `assets/js/repos.js`，数组顺序就是页面展示顺序：
 
 ```js
 window.SITE_GITHUB_REPOS = [
   {
-    name: '仓库名',
+    name: 'yanzi_kb',
     desc: '一句话说明这个项目做了什么、用了什么技术',
-    lang: 'Java',
-    meta: '2025.06',
-    repo: 'https://github.com/YEKONG010/仓库名'   // 填 null 则显示「整理中」且不可点击
+    lang: 'Python',
+    meta: 'FastAPI · Vue3 · MySQL',
+    repo: 'https://github.com/YEKONG010/yanzi_kb'   // 填 null 则显示「整理中」且不可点击
   }
 ];
 ```
 
 改完保存刷新页面即可，不需要任何构建步骤。
 
-### 添加「工作 / 实习经历」区块
+> ⚠️ 当前 `AI-sec` 卡片指向 `https://github.com/YEKONG010/AI-sec`，若该地址 404（未 fork / 私有），
+> 请把 `repos.js` 和工作经历、项目卡片里的链接改成实际可访问的地址（例如原仓库
+> `https://github.com/luyuminga/AI-sec`），否则访客会点到 GitHub 的 404 页。
 
-简历目前只有教育 + 项目，暂无实习/工作经历。等有了之后，在 `index.html` 里把下面这段
-粘贴到 `<!-- ================= 荣誉奖项 ================= -->` **之前**，并按需改文案即可
-（样式复用现有的卡片与时间徽章类名）：
+### 新增一段工作经历
 
-```html
-<section class="section" id="experience">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="eyebrow">Experience</p>
-      <h2 class="section-title">工作与实习经历</h2>
-    </div>
-
-    <article class="card about-card reveal">
-      <div class="edu-head">
-        <div>
-          <p class="edu-school">公司名称</p>
-          <p class="edu-major">Java 后端开发实习生</p>
-        </div>
-        <span class="edu-time">2025.07 – 2025.09</span>
-      </div>
-      <ul class="bullets" style="margin-top:18px">
-        <li><svg class="ic"><use href="#i-check"></use></svg><span><b>做了什么</b>：负责 XX 模块的接口开发，日均调用量 XX。</span></li>
-        <li><svg class="ic"><use href="#i-check"></use></svg><span><b>怎么做的</b>：用 Redis 缓存热点数据，接口 P99 从 XX ms 降到 XX ms。</span></li>
-        <li><svg class="ic"><use href="#i-check"></use></svg><span><b>结果</b>：上线后 XX 指标提升 XX%。</span></li>
-      </ul>
-    </article>
-  </div>
-</section>
-```
-
-同时在头部导航、移动端菜单、页脚导航里各加一条 `<a href="#experience">工作经历</a>`。
+`工作经历` 区块是单张卡片（`.exp-card`），公司、岗位、时间在 `.exp-head` 里，
+职责条目在 `.bullets.exp-duties` 里，参与项目在 `.exp-projects > .exp-item` 里。
+换公司时复制整段 `<article class="card exp-card reveal">…</article>` 即可，样式全部复用。
 
 ## 部署（GitHub Pages）
 
@@ -108,7 +90,7 @@ Source 为 `Deploy from a branch` / `main` / `/ (root)`）。
 
 ```bash
 git add -A
-git commit -m "feat: 个人作品集首页"
+git commit -m "feat: 更新站点内容"
 git push origin main
 ```
 
